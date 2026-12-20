@@ -1,0 +1,3 @@
+http://github.com
+https://apify.com
+example.com/this-page-does-not-exist
