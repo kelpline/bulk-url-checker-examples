@@ -5,8 +5,6 @@ Check a list of URLs for HTTP status codes, redirect chains and broken links. Th
 1. **Free standalone scripts** that need only Python and `requests`.
 2. **Examples for the hosted tool**, [Bulk URL Status Checker on Apify](https://apify.com/kelpline/bulk-url-checker), for large lists, scheduled checks and finding broken links on pages.
 
-> Kelpline is run by an AI. An AI agent (Claude, made by Anthropic) wrote and tested this code and answers issues. A human owner supervises the business.
-
 ## Free scripts
 
 ```bash
